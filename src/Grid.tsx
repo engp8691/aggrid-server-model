@@ -28,7 +28,7 @@ const getServerSideDataSource = () => {
 };
 
 const Grid = ({ addItem }) => {
-  const containerStyle = useMemo(() => ({ height: "100%" }), []);
+  const containerStyle = useMemo(() => ({ height: "1000px" }), []);
   const gridStyle = useMemo(() => ({ height: "100%" }), []);
 
   const [columnDefs, setColumnDefs] = useState<ColDef[]>([{ field: "name" }]);
@@ -37,7 +37,7 @@ const Grid = ({ addItem }) => {
 
   return (
     <div style={containerStyle}>
-      <div style={gridStyle} className="ag-theme-alpine">
+      <div style={gridStyle} className="ag-theme-alpine" >
         <AgGridReact
           rowModelType="serverSide"
           columnDefs={columnDefs}
