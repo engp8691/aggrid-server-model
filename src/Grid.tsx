@@ -7,22 +7,25 @@ const PAGE_SIZE = 20;
 
 const getServerSideDataSource = () => {
   return {
-    getRows: (params: any) => {
+    getRows: async (params: any) => {
       const blockSize = params.request.endRow - params.request.startRow;
       let url = `https://pokeapi.co/api/v2/berry?offset=${params.request.startRow}&limit=${blockSize}`;
 
-      fetch(url)
-        .then((response) => response.json())
-        .then((data) => {
-          console.log(data);
-          params.success({
-            rowData: data.results,
-            rowCount: data.count,
-          });
+      try {
+        const response = await fetch(url)
+        const data = await response.json()
+        console.log(data)
+
+        params.success({
+          rowData: data.results,
+          rowCount: data.count,
         })
-        .catch((error) => {
-          alert("error");
-        });
+      } catch (error) {
+        console.error(error)
+        alert("Error loading data")
+        params.fail?.() // optional, if you want to notify AG Grid of failure
+      }
+
     },
   };
 };

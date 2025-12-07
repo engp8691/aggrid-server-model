@@ -32,7 +32,6 @@
     "@ag-grid-enterprise/side-bar": "32.3.9",
     "@ag-grid-enterprise/status-bar": "32.3.9",
     "@ag-grid-enterprise/viewport-row-model": "32.3.9",
-    "axios": "1.7.7",
     "cors": "^2.8.5",
     "express": "^5.2.1"
   },
