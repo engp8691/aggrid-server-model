@@ -17,7 +17,7 @@ import {
   ContextMenuModule,
   ServerSideRowModelModule,
 } from "ag-grid-enterprise";
-import { IOlympicDataWithId } from "./interfaces";
+
 ModuleRegistry.registerModules([
   PaginationModule,
   ColumnsToolPanelModule,
@@ -26,6 +26,10 @@ ModuleRegistry.registerModules([
   ServerSideRowModelModule,
   ...(process.env.NODE_ENV !== "production" ? [ValidationModule] : []),
 ]);
+
+interface IOlympicDataWithId {
+    name: string;
+}
 
 const getServerSideDatasource: () => IServerSideDatasource = () => {
   return {
