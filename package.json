@@ -1,39 +1,11 @@
 {
-  "name": "ag-grid-infinite-pagination",
-  "version": "1.0.0",
-  "private": true,
   "dependencies": {
-    "react": "18",
-    "react-dom": "18",
-    "@types/react": "18",
-    "@types/react-dom": "18",
-    "@ag-grid-community/react": "32.3.9",
-    "@ag-grid-community/core": "32.3.9",
-    "@ag-grid-community/styles": "32.3.9",
-    "@ag-grid-community/client-side-row-model": "32.3.9",
-    "@ag-grid-community/infinite-row-model": "32.3.9",
-    "@ag-grid-community/csv-export": "32.3.9",
-    "@ag-grid-enterprise/core": "32.3.9",
-    "@ag-grid-enterprise/charts-enterprise": "32.3.9",
-    "@ag-grid-enterprise/sparklines": "32.3.9",
-    "@ag-grid-enterprise/clipboard": "32.3.9",
-    "@ag-grid-enterprise/column-tool-panel": "32.3.9",
-    "@ag-grid-enterprise/excel-export": "32.3.9",
-    "@ag-grid-enterprise/filter-tool-panel": "32.3.9",
-    "@ag-grid-enterprise/master-detail": "32.3.9",
-    "@ag-grid-enterprise/menu": "32.3.9",
-    "@ag-grid-enterprise/range-selection": "32.3.9",
-    "@ag-grid-enterprise/rich-select": "32.3.9",
-    "@ag-grid-enterprise/row-grouping": "32.3.9",
-    "@ag-grid-enterprise/server-side-row-model": "32.3.9",
-    "@ag-grid-enterprise/set-filter": "32.3.9",
-    "@ag-grid-enterprise/multi-filter": "32.3.9",
-    "@ag-grid-enterprise/advanced-filter": "32.3.9",
-    "@ag-grid-enterprise/side-bar": "32.3.9",
-    "@ag-grid-enterprise/status-bar": "32.3.9",
-    "@ag-grid-enterprise/viewport-row-model": "32.3.9",
-    "cors": "^2.8.5",
-    "express": "^5.2.1"
+    "ag-grid-community": "34.1.2",
+    "ag-grid-enterprise": "34.1.2",
+    "ag-grid-react": "34.1.2",
+    "alasql": "^4.11.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
   },
   "scripts": {
     "start": "vite",
@@ -41,7 +13,10 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
     "@vitejs/plugin-react": "^4.0.0",
+    "typescript": "^4.9.5",
     "vite": "^5.0.0"
   }
 }
